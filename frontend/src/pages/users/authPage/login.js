@@ -82,7 +82,7 @@ const LoginPage = () => {
                         <div className="row align-items-center">
                             <div className="header-text mb-2">
                                 <h2 className="fw-bold">Xin chào</h2>
-                                <p>Chào mừng bạn đến với website Sao Việt</p>
+                                <p>Chào mừng bạn đến với Sao Việt</p>
                             </div>
 
                             <form onSubmit={handleLogin}>

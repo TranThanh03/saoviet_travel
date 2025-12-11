@@ -263,7 +263,7 @@ const ForgotPasswordPage = () => {
 
                 {step === 3 && (
                     <form onSubmit={handleNewPasswordSubmit} className="animate-fade">
-                        <span>Vui lòng thay đổi mật khẩu trong vòng 10 phút.</span>
+                        <span className="d-block text-center">Thay đổi mật khẩu trong vòng 10 phút</span>
                         <label className="mt-1">Mật khẩu mới</label>
                         <PasswordInput
                             value={newPassword}

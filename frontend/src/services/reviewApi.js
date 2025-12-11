@@ -1,5 +1,4 @@
 import axiosInstance from "utils/axiosInstance";
-import axiosInstanceAdmin from "utils/axiosInstanceAdmin";
 
 const ReviewApi = {
     getAll: (id) => {
@@ -7,15 +6,15 @@ const ReviewApi = {
     },
 
     create: (bookingId, data) => {
-        return axiosInstanceAdmin.post(`/api/v1/reviews/${bookingId}`, data);
+        return axiosInstance.post(`/api/v1/reviews/${bookingId}`, data);
     },
 
     delete: (id) => {
-        return axiosInstanceAdmin.delete(`/api/v1/reviews/${id}`);
+        return axiosInstance.delete(`/api/v1/reviews/${id}`);
     },
 
     check: (bookingId) => {
-        return axiosInstanceAdmin.get(`/api/v1/reviews/${bookingId}/check`);
+        return axiosInstance.get(`/api/v1/reviews/${bookingId}/check`);
     }
 };
 
